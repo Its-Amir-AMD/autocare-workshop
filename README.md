@@ -7,7 +7,7 @@
   <p>پذیرش خودرو، پرونده مشتریان، سفارش تعمیر، قطعات و انبار، فاکتور و گزارش‌های مدیریتی در یک سامانه فارسی و راست‌چین.</p>
 
   <p>
-    <img src="https://img.shields.io/badge/Node.js-22%2B-339933?logo=nodedotjs&logoColor=white" alt="Node.js 22+">
+    <img src="https://img.shields.io/badge/Node.js-22.5%2B-339933?logo=nodedotjs&logoColor=white" alt="Node.js 22+">
     <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=111827" alt="React 19">
     <img src="https://img.shields.io/badge/Vite-8-646CFF?logo=vite&logoColor=white" alt="Vite 8">
     <img src="https://img.shields.io/badge/Express-5-111827?logo=express&logoColor=white" alt="Express 5">
@@ -124,7 +124,7 @@
 
 ### پیش‌نیازها
 
-- Node.js نسخه 22 یا جدیدتر
+- Node.js نسخه 22.5 یا جدیدتر
 - npm
 - Git
 
