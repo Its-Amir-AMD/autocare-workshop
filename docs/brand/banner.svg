@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="460" viewBox="0 0 1600 460" role="img" aria-labelledby="title desc">
+<title id="title">اتوکار | مدیریت یکپارچه تعمیرگاه خودرو</title>
+<desc id="desc">بنر معرفی سامانه اتوکار با تم سرمه‌ای و نارنجی</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#091525"/><stop offset=".55" stop-color="#142943"/><stop offset="1" stop-color="#0b1728"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff9d42"/><stop offset="1" stop-color="#ef5b12"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#f97316" stop-opacity=".28"/><stop offset="1" stop-color="#f97316" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="46" height="46" patternUnits="userSpaceOnUse"><path d="M46 0H0V46" fill="none" stroke="#d8e7f7" stroke-opacity=".055" stroke-width="1"/></pattern>
+  <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="22"/></filter>
+</defs>
+<rect width="1600" height="460" rx="34" fill="url(#bg)"/>
+<rect width="1600" height="460" rx="34" fill="url(#grid)"/>
+<circle cx="1400" cy="80" r="370" fill="url(#glow)"/>
+<circle cx="1400" cy="80" r="220" fill="none" stroke="#f8fafc" stroke-opacity=".055" stroke-width="2"/>
+<circle cx="1400" cy="80" r="280" fill="none" stroke="#f8fafc" stroke-opacity=".04" stroke-width="2"/>
+<path d="M0 390C250 320 390 500 670 420S1100 315 1600 405" fill="none" stroke="#f8fafc" stroke-opacity=".07" stroke-width="2"/>
+<g transform="translate(1240 120)">
+  <circle cx="120" cy="120" r="112" fill="#f97316" opacity=".1" filter="url(#shadow)"/>
+  <rect x="22" y="22" width="196" height="196" rx="48" fill="url(#accent)"/>
+  <rect x="32" y="32" width="176" height="176" rx="40" fill="none" stroke="#fff" stroke-opacity=".24" stroke-width="2"/>
+  <g transform="translate(67 65) scale(2.75)" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21 3a8 8 0 0 0-10.5 10.5L3.2 20.8a3 3 0 0 0 4.2 4.2l7.3-7.3A8 8 0 0 0 25.2 7.2l-5.3 5.3-4.4-4.4L21 3Z"/>
+  </g>
+</g>
+<g fill="#f8fafc" font-family="Vazirmatn,Tahoma,Arial,sans-serif" text-anchor="end" direction="rtl">
+  <text x="1150" y="172" font-size="30" font-weight="600" fill="#ffb36d">AUTOCARE WORKSHOP</text>
+  <text x="1150" y="260" font-size="76" font-weight="800">اتوکار</text>
+  <text x="1150" y="320" font-size="31" font-weight="500" fill="#d6e1ef">مدیریت یکپارچه تعمیرگاه خودرو</text>
+  <text x="1150" y="374" font-size="22" fill="#9fb0c5">از پذیرش خودرو تا تعمیر، انبار، فاکتور و گزارش مدیریتی</text>
+</g>
+<g fill="#d6e1ef" font-family="Vazirmatn,Tahoma,Arial,sans-serif" font-size="17">
+  <text x="78" y="86" opacity=".72">WORKSHOP MANAGEMENT PLATFORM</text>
+  <text x="78" y="420" opacity=".55">PERSIAN · RTL · JALALI CALENDAR · PWA</text>
+</g>
+</svg>
