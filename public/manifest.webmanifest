@@ -1,0 +1,19 @@
+{
+  "name": "اتوکار | سامانه مدیریت تعمیرگاه خودرو",
+  "short_name": "اتوکار",
+  "description": "نرم‌افزار مدیریت تعمیرگاه خودرو: پذیرش خودرو، سفارش تعمیر، چک‌لیست، انبار، فاکتور و گزارش‌ها",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#0f1b2d",
+  "background_color": "#0f1b2d",
+  "categories": ["business", "productivity", "utilities"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
